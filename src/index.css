@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at 50% -10%, #13633a 0%, #0b1f17 55%, #07140e 100%);
+  color: #f4f7f2;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100%;
+}
+
+#root {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  position: relative;
+  padding-bottom: 88px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  backdrop-filter: blur(8px);
+}
+
+.btn {
+  border-radius: 14px;
+  font-weight: 700;
+  transition: transform 0.06s ease, opacity 0.2s ease;
+}
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: #d7ff3e;
+  color: #0b1f17;
+}
+.btn-ghost {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f4f7f2;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
